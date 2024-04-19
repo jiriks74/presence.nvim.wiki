@@ -1,3 +1,11 @@
+## I did not update this
+Since taking over this project I have not looked into this Wiki page.
+
+I'm leaving it here in case you'd like to read it but I do not guarantee
+the corretcness of the information below.
+
+---
+
 Discord Rich Presence Plugins
 * [hugolgst/vimsence](https://github.com/hugolgst/vimsence)
 * [vbe0201/vimdiscord](https://github.com/vbe0201/vimdiscord)
