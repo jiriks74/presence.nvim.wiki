@@ -1,4 +1,5 @@
-> **tldr;**
+> [!Important]
+>
 > * Rich Presence in WSL 1 is supported but with some manual setup
 (see [setup instructions](#installation--setup-instructions))
 > * Rich Presence in WSL 2 is _not supported_ (see [explanation](#wsl-2))
@@ -26,7 +27,9 @@ Rich Presence in WSL 1 is supported with the use of [`socat`](https://linux.die.
 and [`npiperelay`](https://github.com/jstarks/npiperelay),
 both of which needs to be installed, set up, and run prior to using Neovim in WSL.
 
-> **Note**: Just a heads up, the following setup process is kinda hefty!
+> [!Note]
+>
+> Just a heads up, the following setup process is kinda hefty!
 Though it may be possible to have a more "out-of-the-box" experience here
 by simply opening a port and using an ad-hoc TCP socket at runtime,
 that would open potential attack vectors for malicious code on your machine
@@ -90,6 +93,7 @@ You may need to tweak the commands for other Linux distributions.
 in Discord Rich Presence in Windows! :tada:
 
 ## WSL 2
+
 **WSL 2 is not supported** :( :x:
 
 WSL 2 is different from WSL 1 in [various ways](https://docs.microsoft.com/en-us/windows/wsl/compare-versions#accessing-network-applications),
@@ -108,6 +112,7 @@ on their GitHub repo to go off on:
 * [AF_UNIX abstract on Windows do not work](https://github.com/microsoft/WSL/issues/4240)
 
 > [!Note]
+>
 > According to @takase1121 in [this issue](https://github.com/andweeb/presence.nvim/issues/36)
 > using the instructions for WSL 1 may work for WSL 2, but, as this has not been
 > thoroughly tested, WSL 2 support is still not yet explicitly supported.
